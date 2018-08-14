@@ -11,3 +11,13 @@
 * More interpolation filterings - Bicubic, Lanzcos-3, B-Spline.
 * Easy to use
 * LGPLv3
+
+# Tested systems
+* Intel Core2Duo, Dualcore x86.64, Windows 7 64bit and 10 64bit w/ MinGW-W64
+* Intel Core i5 2450M, Windows 10 64bit w/ MinGW-W64
+* Intel Core i5 3570, Windows 10 64bit w/ MinGW-W64
+* Intel Core i5 7200U, Windows 10 64bit w/ MinGW-w64
+* Raspberry Pi 3 Model B+ w/ built-in gcc ( armhf )
+* nVidia Jetson TX2 w/ built-in gcc ( aarch64 )
+* BeagleBone Black w/ built-in gcc ( armhf )
+* Snapdragon 435 ( EMUI 5.1, Android 7.0 ) Termux GCC 6.0.1 ( aarch64 )
