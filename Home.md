@@ -21,3 +21,6 @@
 * nVidia Jetson TX2 w/ built-in gcc ( aarch64 )
 * BeagleBone Black w/ built-in gcc ( armhf )
 * Snapdragon 435 ( EMUI 5.1, Android 7.0 ) Termux GCC 6.0.1 ( aarch64 )
+
+# Not supported
+* M$VC - no plan to support this junk.
