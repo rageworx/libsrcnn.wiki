@@ -24,3 +24,7 @@
 
 # Not supported
 * M$VC - no plan to support this junk.
+
+# Issue
+* No OpenMP for MacOSX, you can use HPC-GCC but it should bring more compatibility with Apple compiler.
+* M$VC stopped to support higher version of OpenMP, they are using concurrency - I don't have any plan to use their sucking whatever.
