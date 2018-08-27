@@ -32,4 +32,4 @@
 * M$VC stopped to support higher version of OpenMP, instead of, they are using concurrency - I don't have any plan to use their sucking whatever.
 
 # Helpful references
-* (Building test program with Makefile.test)[How2BuildTest]
+* [Building test program with Makefile.test](How2BuildTest)
