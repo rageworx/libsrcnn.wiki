@@ -19,7 +19,7 @@ Here is some simple sequence to complete build test program.
 First, Configure fltk and make them all, then install to your system ( not able to M$VC ) as like this:
 ```
 (somewhere your project root)/fltk-1.3.4-2-ts $ ./configure --with-abiversion=10304
-(somewhere your project root)/fltk-1.3.4-2-ts $ make -j (your cpu core x 2 )
+(somewhere your project root)/fltk-1.3.4-2-ts $ make -j ( numbers of your cpu core x 2 )
 (somewhere your project root)/fltk-1.3.4-2-ts $ sudo make install
 ```
 It should be better install fltk to your system ( nothing to harm for your platform if you didn't ever used FLTK. )
