@@ -1,13 +1,13 @@
 # Requirements
-You need to clone or download my fltk-1.3.4-2-ts and fl_imgtk from here.
-- https://github.com/rageworx/fltk-1.3.4-2-ts
+You need to clone or download my fltk-custom and fl_imgtk from here.
+- https://github.com/rageworx/fltk-custom
 - https://github.com/rageworx/fl_imgtk
 
 Recommend put every projects in same directory level to build it withour error.
 
 ex:
 ```
-(project root path)/fltk-1.3.4-2-ts
+(project root path)/fltk-custom
 (project root path)/fl_imgtk
 (prohect root path)/libsrcnn
 ```
@@ -18,9 +18,9 @@ Here is some simple sequence to complete build test program.
 
 First, Configure fltk and make them all, then install to your system ( not able to M$VC ) as like this:
 ```
-(somewhere your project root)/fltk-1.3.4-2-ts $ ./configure --with-abiversion=10304
-(somewhere your project root)/fltk-1.3.4-2-ts $ make -j ( numbers of your cpu core x 2 )
-(somewhere your project root)/fltk-1.3.4-2-ts $ sudo make install
+(somewhere your project root)/fltk-custom $ ./configure
+(somewhere your project root)/fltk-custom $ make -j ( numbers of your cpu core x 2 )
+(somewhere your project root)/fltk-custom $ sudo make install
 ```
 It should be better install fltk to your system ( nothing to harm for your platform if you didn't ever used FLTK. )
 
