@@ -33,3 +33,4 @@
 
 # Helpful references
 * [Building test program with Makefile.test](How2BuildTest)
+* [Make better performance with OpenMP on macOS](OpenMP-on-macOS)
