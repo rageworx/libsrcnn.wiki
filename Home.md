@@ -26,7 +26,7 @@
 * M$VC - no plan to support this junk.
 
 # Issue
-* No OpenMP for MacOSX, you can use "homebrew llvm" but it should bring more compatibility with Apple compiler.
+* No OpenMP for Xcode of macOS, you can use "homebrew llvm" but it should bring more compatibility with Apple compiler.
 * My project supports LLVM-GCC ( clang symlink ) to building library and testing programs.
 * Performance at macOS12 may not wonderful, took 6 sec for 960x540 RGB image scaling up to double.
 * M$VC stopped to support higher version of OpenMP, instead of, they are using concurrency - I don't have any plan to use their sucking whatever.
